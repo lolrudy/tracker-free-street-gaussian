@@ -1,0 +1,23 @@
+imageio
+imageio-ffmpeg
+matplotlib
+mmcv==1.6.0
+numpy
+omegaconf
+open3d
+opencv-python
+pandas
+pillow
+plotly
+plyfile
+pycocotools
+pyrotation
+rich
+scikit-image
+scikit-learn
+scipy
+tensorboard
+tqdm
+
+# Waymo Open Dataset dependencies
+waymo-open-dataset-tf-2-11-0==1.6.0

@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Native extension build products
+build/
+dist/
+*.so
+*.pyd
+*.dll
+
+# Environments and editor/OS files
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.DS_Store
+.idea/
+.vscode/
+
+# Datasets, checkpoints, and experiment outputs
+data/waymo/raw/
+data/waymo/processed/
+work_dirs/
+kitti_output/
+video/
+*.ckpt
+*.pth
+*.pt
+*.csv
+
+# Generated media (repository assets remain trackable)
+**/*.png
+**/*.jpg
+!assets/**/*.png
+!assets/**/*.jpg
+
+# Keep the small, versioned split definitions.
+!data/waymo/*.txt
+!data/waymo_splits/*.txt
